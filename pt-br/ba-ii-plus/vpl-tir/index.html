@@ -60,7 +60,7 @@
 var chosen='';try{chosen=localStorage.getItem('kl-lang')||''}catch(e){}
 document.querySelectorAll('a.lang,[data-lang-banner] a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('kl-lang',a.getAttribute('lang').slice(0,2).toLowerCase())}catch(e){}})});
 var first=((navigator.languages||[navigator.language||''])[0]||'').slice(0,2).toLowerCase();if(!chosen&&first)document.querySelectorAll('[data-lang-banner]').forEach(function(b){if(b.getAttribute('data-lang-banner').slice(0,2).toLowerCase()===first)b.hidden=false})})();</script>
-<script src="/tools-c67a8a30b9.js" defer></script>
+<script src="/tools-f0ae28d7ab.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"ba6d7e60026c4baf83438277fdbe0a52"}'></script>
 </body>
 </html>
